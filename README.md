@@ -1,0 +1,1 @@
+# WS-Rental-Solutions-auth-service
